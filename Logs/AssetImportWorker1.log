@@ -1,0 +1,813 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.4/staging' branch; Version is '6000.4.10f1 (feeafc12a938) revision 16706300'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Core' Language: 'en' Physical Memory: 15676 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-08-15T00:27:18Z
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-aidyn" at "2026-08-15T00:27:18.604243Z"
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.4.10f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+C:/Users/aidyn/Documents/Game Dev/WollhabenPrototype
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+53906
+-licensingIpc
+LicenseClient-aidyn
+-force-d3d12
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/aidyn/Documents/Game Dev/WollhabenPrototype
+C:/Users/aidyn/Documents/Game Dev/WollhabenPrototype
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [44272]  Target information:
+
+Player connection [44272]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 3440164372 [EditorId] 3440164372 [Version] 1048832 [Id] WindowsEditor(7,Cum_Machine) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [44272]  * "[IP] 192.168.0.101 [Port] 0 [Flags] 2 [Guid] 3440164372 [EditorId] 3440164372 [Version] 1048832 [Id] WindowsEditor(7,Cum_Machine) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [44272] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [44272] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 139.69 ms, found 4 plugins.
+Initialize engine version: 6000.4.10f1 (feeafc12a938)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.4.10f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/aidyn/Documents/Game Dev/WollhabenPrototype/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3050 6GB Laptop GPU (ID=0x25ac)
+    Vendor:          NVIDIA
+    VRAM:            6002 MB
+    App VRAM Budget: 5234 MB
+    Driver:          31.0.15.5176
+Shader 'Universal Render Pipeline/Nature/SpeedTree7': fallback shader 'Hidden/Universal Render Pipeline/FallbackError' not found
+Shader 'Universal Render Pipeline/Nature/SpeedTree7': dependency 'BillboardShader' shader 'Universal Render Pipeline/Nature/SpeedTree7 Billboard' not found
+Shader 'Hidden/Universal Render Pipeline/StencilDeferred': fallback shader 'Hidden/Universal Render Pipeline/FallbackError' not found
+Shader 'Hidden/Universal Render Pipeline/ClusterDeferred': fallback shader 'Hidden/Universal Render Pipeline/FallbackError' not found
+Shader 'Hidden/Universal Render Pipeline/FallbackError': fallback shader 'Hidden/Core/FallbackError' not found
+Shader 'Universal Render Pipeline/Lit': fallback shader 'Hidden/Universal Render Pipeline/FallbackError' not found
+Shader 'Universal Render Pipeline/Particles/Unlit': fallback shader 'Hidden/Universal Render Pipeline/FallbackError' not found
+Shader 'Universal Render Pipeline/VR/SpatialMapping/Occlusion': fallback shader 'Hidden/Universal Render Pipeline/FallbackError' not found
+Shader 'Universal Render Pipeline/VR/SpatialMapping/Wireframe': fallback shader 'Hidden/Universal Render Pipeline/FallbackError' not found
+Shader 'Universal Render Pipeline/Simple Lit': fallback shader 'Hidden/Universal Render Pipeline/FallbackError' not found
+Shader 'Universal Render Pipeline/Particles/Simple Lit': fallback shader 'Universal Render Pipeline/Particles/Unlit' not found
+Shader 'Universal Render Pipeline/Particles/Lit': fallback shader 'Universal Render Pipeline/Particles/Simple Lit' not found
+Shader 'Universal Render Pipeline/Nature/SpeedTree7 Billboard': fallback shader 'Hidden/Universal Render Pipeline/FallbackError' not found
+Shader 'Universal Render Pipeline/Complex Lit': fallback shader 'Hidden/Universal Render Pipeline/FallbackError' not found
+Shader 'Universal Render Pipeline/Nature/SpeedTree8': fallback shader 'Hidden/Universal Render Pipeline/FallbackError' not found
+Shader 'Hidden/Universal Render Pipeline/Terrain/Lit (Add Pass)': fallback shader 'Hidden/Universal Render Pipeline/FallbackError' not found
+Shader 'TextMeshPro/Distance Field Overlay': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Shader 'Universal Render Pipeline/Baked Lit': fallback shader 'Universal Render Pipeline/Unlit' not found
+Shader 'TextMeshPro/Distance Field SSD': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Shader 'TextMeshPro/Distance Field': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Shader 'Universal Render Pipeline/Unlit': fallback shader 'Hidden/Universal Render Pipeline/FallbackError' not found
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.4.10f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.4.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.4.10f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56580
+CodeReloadManager initialized
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-aidyn"
+[Licensing::IpcConnector] LicenseClient-aidyn channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-aidyn-6000.4.10" at "2026-08-15T00:27:22.0987018Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 36668, path: "C:/Program Files/Unity/Hub/Editor/6000.4.10f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              f67555e7db454a75add9fda1f7e2144e
+  Correlation Id:          5cb0a909c19e6b51a9677177424ad43a
+  External correlation Id: 3504005217236698124
+  Machine Id:              f3iDuQIGe47KwlTLN/MFty72w1g=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-aidyn-6000.4.10" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-aidyn-6000.4.10-notifications" at "2026-08-15T00:27:22.1597299Z"
+[Licensing::Module] Licensing Background thread has ended after 3.56s
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.10f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003625 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.956 seconds
+Domain Reload Profiling: 2131ms
+	BeginReloadAssembly (385ms)
+	RebuildCommonClasses (73ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (150ms)
+	LoadAllAssembliesAndSetupDomain (545ms)
+		LoadAssemblies (379ms)
+		AnalyzeDomain (526ms)
+			TypeCache.Refresh (523ms)
+				TypeCache.ScanAssembly (484ms)
+	FinalizeReload (960ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (100ms)
+			BeforeProcessingInitializeOnLoad (193ms)
+			ProcessInitializeOnLoadAttributes (275ms)
+			ProcessInitializeOnLoadMethodAttributes (241ms)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 16768013084497-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-Editor.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.BurstCompatibilityGen.dll at Library/ScriptAssemblies/Unity.Collections.BurstCompatibilityGen.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.DocCodeSamples.dll at Library/ScriptAssemblies/Unity.Collections.DocCodeSamples.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.PerformanceTests.dll at Library/ScriptAssemblies/Unity.Collections.PerformanceTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.dll at Library/ScriptAssemblies/Unity.Collections.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.Playmode.dll at Library/ScriptAssemblies/Unity.Collections.Tests.Playmode.dll not valid. Loading of assembly skipped.
+Assembly Unity.InputSystem.IntegrationTests.dll at Library/ScriptAssemblies/Unity.InputSystem.IntegrationTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Mathematics.Tests.dll at Library/ScriptAssemblies/Unity.Mathematics.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Nuget.Mono-Cecil.dll at Library/ScriptAssemblies/Unity.Nuget.Mono-Cecil.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Config.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Searcher.EditorTests.dll at Library/ScriptAssemblies/Unity.Searcher.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Settings.Tests.dll at Library/ScriptAssemblies/Unity.Settings.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.ShaderGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.ShaderGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.UnifiedRayTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.28 ms, found 4 plugins.
+Shader 'Universal Render Pipeline/Terrain/Lit': fallback shader 'Hidden/Universal Render Pipeline/FallbackError' not found
+Shader 'Universal Render Pipeline/Terrain/Lit': dependency 'AddPassShader' shader 'Hidden/Universal Render Pipeline/Terrain/Lit (Add Pass)' not found
+Shader 'Universal Render Pipeline/Terrain/Lit': dependency 'BaseMapShader' shader 'Hidden/Universal Render Pipeline/Terrain/Lit (Base Pass)' not found
+Shader 'Universal Render Pipeline/Terrain/Lit': dependency 'BaseMapGenShader' shader 'Hidden/Universal Render Pipeline/Terrain/Lit (Basemap Gen)' not found
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 2.41 ms, found 4 plugins.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Wollhaben
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.416 seconds
+Domain Reload Profiling: 18286ms
+	BeginReloadAssembly (360ms)
+		DisableScriptedObjects (10ms)
+		CreateAndSetChildDomain (73ms)
+	RebuildCommonClasses (72ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (14429ms)
+	LoadAllAssembliesAndSetupDomain (1989ms)
+		LoadAssemblies (1655ms)
+		AnalyzeDomain (525ms)
+			TypeCache.Refresh (416ms)
+				TypeCache.ScanAssembly (393ms)
+			BuildScriptInfoCaches (92ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (1416ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (187ms)
+			ProcessInitializeOnLoadAttributes (760ms)
+			ProcessInitializeOnLoadMethodAttributes (146ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+WARNING: Shader Unsupported: 'Hidden/Universal Render Pipeline/Terrain/Lit (Base Pass)' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 2.76 ms, found 4 plugins.
+Unloading 27 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7338 unused Assets / (5.6 MB). Loaded Objects now: 8179.
+Memory consumption went from 160.3 MB to 154.7 MB.
+Total: 18.515800 ms (FindLiveObjects: 1.528400 ms CreateObjectMapping: 1.716100 ms MarkObjects: 8.616200 ms  DeleteObjects: 6.650800 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 178597.895556 seconds.
+  path: Assets/Scripts/DialogueSystem/SCR_Dialogue_Window.cs
+  importAddress: Guid(7595b49324317cb45acbbbc551d77fb3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/DialogueSystem/SCR_Dialogue_Window.cs using Guid(7595b49324317cb45acbbbc551d77fb3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd05442b1d158a2b93fdd9debabef21bb') in 0.1234557 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad0166355cc14b673362db0d8de2e8e9 DependenciesID=e7538b0596d57cdde2324076d217c14e StaticDependenciesID=ba0fd7cc59e4b0c9d611c7433d77d5ee 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Scripts/Controls/SCR_Player_Controller.cs
+  importAddress: Guid(dc5b1e6cb74aafd4c996d57dcab5e429) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Controls/SCR_Player_Controller.cs using Guid(dc5b1e6cb74aafd4c996d57dcab5e429) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c9300c47ae973506dad08eca53079605') in 0.0231425 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=783746dd04a7b148de5ec8dfd625acd6 DependenciesID=8de2d17a5499b4b9966b84a917281710 StaticDependenciesID=f93f070ff8433821c2e44df7f7b61d06 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Scripts/Controls/SCR_Camera_Manager.cs
+  importAddress: Guid(55978c233f0a18c4aa69856ba34e4aa4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Controls/SCR_Camera_Manager.cs using Guid(55978c233f0a18c4aa69856ba34e4aa4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2567ca75da47a9c4859edd9dc37104cb') in 0.0177008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f2921ad4d2ffdca13c1f0bf3ce95a448 DependenciesID=662332528565e43cb75daff8dab1d258 StaticDependenciesID=86433e85c8ca6be6531cd55bcb1404e5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Scripts/Controls/SCR_Ground_Checker.cs
+  importAddress: Guid(cbf17c8e0bf67d740b6cccef6a157009) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Controls/SCR_Ground_Checker.cs using Guid(cbf17c8e0bf67d740b6cccef6a157009) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'df18352267cbb90f2f9941c851df5b44') in 0.0190534 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef705bc96a257a9ec492b90f8d603de9 DependenciesID=e8a1f055d262466406f731c5a6ca491b StaticDependenciesID=5ffe203ed60a0d29e1299b27c19a968a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Scripts/DialogueSystem/Save/SCR_Dialogue_Choice_Save_Data.cs
+  importAddress: Guid(7219f7da1e707fc4eac1a99d9d6fa533) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/DialogueSystem/Save/SCR_Dialogue_Choice_Save_Data.cs using Guid(7219f7da1e707fc4eac1a99d9d6fa533) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7dfc5712f376c778ee964c4b365753b8') in 0.0242379 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c71a3b3e908e38b1d1853e786c5c65b2 DependenciesID=52d0588bcec6a798887598f8e4b3c410 StaticDependenciesID=3c2954b22d5d953194557eb2de99c692 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Prefabs/TempPrefabs/FAB_Camera_Drone.prefab
+  importAddress: Guid(45367f67ecbfe3e4caf8d976a20ce60c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/TempPrefabs/FAB_Camera_Drone.prefab using Guid(45367f67ecbfe3e4caf8d976a20ce60c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd059af065ecc2636256de8bc9529372c') in 0.0733595 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2c0d1b41e9aafb5b0c01a95f742f833d DependenciesID=fb9782ee38b3fbc36c61089121561de7 StaticDependenciesID=ca47bd0584a597b007ae13356556290e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 24
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Materials/TempMaterials/TripodCamera/M_Tripod_Base.mat
+  importAddress: Guid(213a498e47fa42b49845af7eb243f881) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Materials/TempMaterials/TripodCamera/M_Tripod_Base.mat using Guid(213a498e47fa42b49845af7eb243f881) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3efeea8408eb58f7cee2753e6f2a778c') in 0.0468262 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a39a6e8c766662d8b7790fe5da5c2c2f DependenciesID=88f8f0101c75c68ff389123f2d478167 StaticDependenciesID=45a7fb0b5755498acaf53bdec2b87adb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/2D/Text/TextMesh Pro/Shaders/TMPro_Properties.cginc
+  importAddress: Guid(3997e2241185407d80309a82f9148466) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/2D/Text/TextMesh Pro/Shaders/TMPro_Properties.cginc using Guid(3997e2241185407d80309a82f9148466) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'dbf9381e1afc897b7664a798aa420c75') in 0.025071 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e8580077d61c687397c11e33498d1017 DependenciesID=e83ee4e10b1ee1a144f9dcca486e3686 StaticDependenciesID=ab070b6b75eb729a41727b84a827f49d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Scripts/Interfaces/SINT_IPlaceable.cs
+  importAddress: Guid(5ada76bd8fa129848ad13e32f0f5c4de) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Interfaces/SINT_IPlaceable.cs using Guid(5ada76bd8fa129848ad13e32f0f5c4de) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c576a0821a14120dd887311af70ec562') in 0.0184409 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=940f39d361c889ebee4ea17f771bbd79 DependenciesID=f39f3efd9f16a5ec3ebbb308ff4b434a StaticDependenciesID=0a3b316d35a8c24b7cdba603608ed10a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/2D/Text/TextMesh Pro/Shaders/TMP_SDF.shader
+  importAddress: Guid(68e6db2ebdc24f95958faec2be5558d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/2D/Text/TextMesh Pro/Shaders/TMP_SDF.shader using Guid(68e6db2ebdc24f95958faec2be5558d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c14eb1eea2b906701540f575e479efaf') in 0.0248438 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1a445f33353ff6ce5d5aba72410345d8 DependenciesID=3a550aaa5482a52ef3cf4b9cd2e7e93d StaticDependenciesID=02f2f145754d21c99257be40712f4a63 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/2D/Text/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader
+  importAddress: Guid(48bb5f55d8670e349b6e614913f9d910) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/2D/Text/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader using Guid(48bb5f55d8670e349b6e614913f9d910) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1e0baa0dfa19c52c3cd1258f95bccb7e') in 0.0218549 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8458d67d3f669d0a5cbd9e87a35abf0c DependenciesID=49dceca8c2f5e017ca09b507193fa30a StaticDependenciesID=97e2617c6e2d061a39156ef7584ef903 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Prefabs/TempPrefabs/FAB_Test_Cylinder_Item.prefab
+  importAddress: Guid(e9d843bcc2c1aef4e9ed45f698a027b7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/TempPrefabs/FAB_Test_Cylinder_Item.prefab using Guid(e9d843bcc2c1aef4e9ed45f698a027b7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fd2238879220d16d4762e2098725c520') in 0.0285207 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=252c526a70fea171c1026a231d7064ec DependenciesID=df4c0cb29ce41187467eec85a80838fb StaticDependenciesID=ea479bceebca7b158108ae61cd6c34b8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 23
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Prefabs/TempPrefabs/FAB_Key_Container.prefab
+  importAddress: Guid(ef42ab7736e05424fad447511560cb2c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/TempPrefabs/FAB_Key_Container.prefab using Guid(ef42ab7736e05424fad447511560cb2c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3046ccd57a8b5a40f695cfacfada9fa2') in 0.0432286 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0405372fe7f6bc77f6f7aa04036c6220 DependenciesID=591f83d593b4204363838d5a81c5400c StaticDependenciesID=8bcf0e4d03ee15b60db7d6f234fba001 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Scripts/EditorResources/SCR_Custom_Editor_Extensions.cs
+  importAddress: Guid(9d8a629e731a56f47bf51625c0eb714f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/EditorResources/SCR_Custom_Editor_Extensions.cs using Guid(9d8a629e731a56f47bf51625c0eb714f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '54226f5683d806c7fc1967d33288a067') in 0.0221285 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e329ac676d08bf761edf78fdd7829ea1 DependenciesID=3aaf30df9eb67acf1a9c2054b1b17c5c StaticDependenciesID=ee52cc0d0134ddb4ec8035affa5f131f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/2D/Text/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+  importAddress: Guid(2e498d1c8094910479dc3e1b768306a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/2D/Text/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset using Guid(2e498d1c8094910479dc3e1b768306a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6e053bcc8b7ff0fe16c71c4856427385') in 0.0687304 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55b05ab4f901516d05a031bc8c782e5b DependenciesID=52dc8ce3e407c1110ede123fdbaef33d StaticDependenciesID=8517010cdcf415fd45c6afe5df9513bc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/2D/Text/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat
+  importAddress: Guid(79459efec17a4d00a321bdcc27bbc385) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/2D/Text/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat using Guid(79459efec17a4d00a321bdcc27bbc385) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6c71e0890eca68902f037ffb8d89899b') in 0.0289488 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3bbb12b951cf5eaac936d8e2662f6cd7 DependenciesID=cabc466458b70887cc54fad322efe730 StaticDependenciesID=f2f0736f3a5db41089dc2de22e52e727 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Scripts/EditorResources/UISS_Graph_View_Styles.uss
+  importAddress: Guid(a6a8a4353f583344b85a09214fca1dd1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/EditorResources/UISS_Graph_View_Styles.uss using Guid(a6a8a4353f583344b85a09214fca1dd1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5bca846548bf754c2c2e7a50f0089124') in 0.0301871 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=778ddc41704260cec0b15ad402a010cc DependenciesID=cd14d2f0592c7a086affdbc997624a32 StaticDependenciesID=53746b4b2b4859c19672f2c871cd0591 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Scripts/UI/Inventory/ToolInventory/SCR_Tool_Inventory.cs
+  importAddress: Guid(242bce4a9248f2c479ccb93967752e41) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/UI/Inventory/ToolInventory/SCR_Tool_Inventory.cs using Guid(242bce4a9248f2c479ccb93967752e41) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '38a2468f2efa8007b3429ac638913950') in 0.0226029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a0fdc19c8561441f19b2f5dae80a57a9 DependenciesID=962857b1a97d5273dc6df711e73e02fd StaticDependenciesID=4946d19402168a66d23fb059666ab6f6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Scripts/DialogueSystem/SCR_Dialogue_Inspector.cs
+  importAddress: Guid(cf4b8d45c1cba514b8ca7d3fc354f6ee) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/DialogueSystem/SCR_Dialogue_Inspector.cs using Guid(cf4b8d45c1cba514b8ca7d3fc354f6ee) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b7b7d12b2dbd6c4c57fe3c9080450132') in 0.0199617 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=59ef68cffa6a29fc3ebf4f8d46f982fa DependenciesID=c2780926577e89718e610591ed4a8e73 StaticDependenciesID=877cfc6bbd33df2645c8f9f6bd4405ac 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/2D/Text/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset
+  importAddress: Guid(f952c082cb03451daed3ee968ac6c63e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/2D/Text/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset using Guid(f952c082cb03451daed3ee968ac6c63e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4c9d0e40a5bf39795506cb38b5364045') in 0.0227818 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ab531ecf2b6074ffb93eb91eb8deb3c9 DependenciesID=4103f2d03c19a11e27472b00ace3188e StaticDependenciesID=3bd7c12e974ced77cd719696148b87d2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Scripts/Resources/SaveData/DialogueEditor/NoChoicesExampleFolder/Groups/GroupExample1/GroupExample1.asset
+  importAddress: Guid(86a0254dee2ab3f4ca520a243e0dfd55) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Resources/SaveData/DialogueEditor/NoChoicesExampleFolder/Groups/GroupExample1/GroupExample1.asset using Guid(86a0254dee2ab3f4ca520a243e0dfd55) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3e75abc989758bf2de5e691f7a4b4e58') in 0.0210539 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b062204d27fe4ca850f45e86ae93f134 DependenciesID=476acdacc6cd42f678daa6388645dd24 StaticDependenciesID=adc02de9daec6addc393781445bc61d2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Settings/Graphics/Mobile_RPAsset.asset
+  importAddress: Guid(5e6cbd92db86f4b18aec3ed561671858) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Settings/Graphics/Mobile_RPAsset.asset using Guid(5e6cbd92db86f4b18aec3ed561671858) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '65ca0e82e71a15c83b8f9d5e151b4fe8') in 0.0662815 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0b753728e6a806b1cfdf4eb0844d0591 DependenciesID=e0248f59c257436a3a8b97979a475a15 StaticDependenciesID=7137d3fa952cebfee2bbacb52c5eb997 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Scripts/Resources/SaveData/DialogueEditor/Graphs/MultipleChoiceExampleGraph.asset
+  importAddress: Guid(f4d698952c3fe034687dfa3daa567d31) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Resources/SaveData/DialogueEditor/Graphs/MultipleChoiceExampleGraph.asset using Guid(f4d698952c3fe034687dfa3daa567d31) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3298228ad6bca8d77277776a3931501d') in 0.0205899 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f7fc2b223f78798bcd9e64cc5970fa45 DependenciesID=29e092e51d339f380e8d8ee93f164ca7 StaticDependenciesID=e4cebb8aed80aefd941c475ba7012d6f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Scripts/Controls/SCR_Tripod_Controller.cs
+  importAddress: Guid(d432757cc270d8747a2703e02e14c8fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Controls/SCR_Tripod_Controller.cs using Guid(d432757cc270d8747a2703e02e14c8fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '176f130fd7e436981fd2c0464f1ae886') in 0.0237648 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=26e3b2b8421d31eabc84ce5cf880d521 DependenciesID=335a90a09d1333033fbcb0ba4c2b6c31 StaticDependenciesID=883c6908de4ad40e0ad883017b585e04 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Scripts/Resources/SaveData/DialogueEditor/NoChoicesExampleFolder/Groups/GroupExample2/Dialogues/DialogueName3.asset
+  importAddress: Guid(e8d42a3461fec4b4c8d75a7273f0af2b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Resources/SaveData/DialogueEditor/NoChoicesExampleFolder/Groups/GroupExample2/Dialogues/DialogueName3.asset using Guid(e8d42a3461fec4b4c8d75a7273f0af2b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '83e9892b8d9000993a9e8e4c29fbab07') in 0.025338 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d86b22bb3f90dbb5b2d8916fad04b01d DependenciesID=a119d898a162c47f386b6892219431c6 StaticDependenciesID=af060bd1e8b97a7f0b09863a72dad505 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Scripts/Resources/SaveData/DialogueEditor/NoChoicesExampleFolder/Groups/GroupExample1/Dialogues/DialogueName1.asset
+  importAddress: Guid(e8e0a506f8d7e2b45b5e053ab99d49f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Resources/SaveData/DialogueEditor/NoChoicesExampleFolder/Groups/GroupExample1/Dialogues/DialogueName1.asset using Guid(e8e0a506f8d7e2b45b5e053ab99d49f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2bcc3c7ca1d6e5812328ff8de0e91891') in 0.0191462 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=955f3d6fce9dcb759b44af8ec072a44e DependenciesID=a7626238b398df4d98335e456fdba417 StaticDependenciesID=5c185bf07c7999b4a3115908e9169c0b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Prefabs/TempPrefabs/FAB_Key_Item.prefab
+  importAddress: Guid(dfcd1a1bbe0e2814ca2d644e20c3a3fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/TempPrefabs/FAB_Key_Item.prefab using Guid(dfcd1a1bbe0e2814ca2d644e20c3a3fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '661812ab494fc9f6beb9ab31766b9378') in 0.0489683 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=79327d7c7986cd5ebe78fe08600a184d DependenciesID=d43369a03785c87b1aa2fac27b616e5d StaticDependenciesID=c00baf96b56b67781c1d9731bf86f3f0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Scripts/EditorResources/UISS_Variables.uss
+  importAddress: Guid(820ce6375ce13814e9749678a915a22a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/EditorResources/UISS_Variables.uss using Guid(820ce6375ce13814e9749678a915a22a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '77f2f4fb3c7f229105704b10c63b1515') in 0.0197036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=825c1615d12239ba2cdf0dd512be1402 DependenciesID=a1ad915cb17bb25860a0cc1d52c29908 StaticDependenciesID=fcb15228d962a027bfc1a1e8108a6389 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Scripts/Resources/SaveData/DialogueEditor/MultipleChoiceExampleFolder/Dialogues/IntroChoice.asset
+  importAddress: Guid(f73cc4b297355d246954402d61a5827f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Resources/SaveData/DialogueEditor/MultipleChoiceExampleFolder/Dialogues/IntroChoice.asset using Guid(f73cc4b297355d246954402d61a5827f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9a409d7533119130e85bc8d8b9723f76') in 0.0236944 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3d2e3ad2c1a64da8e83ee133a88f9317 DependenciesID=f2bef2cff41b809629340270e88b95c3 StaticDependenciesID=cd10a2c8b513ef5c091368989fc8374d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/Scripts/DialogueSystem/Save/SCR_Dialogue_Save_Load_System.cs
+  importAddress: Guid(d6d6842206e5ade4fa33d2d2b16af89b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/DialogueSystem/Save/SCR_Dialogue_Save_Load_System.cs using Guid(d6d6842206e5ade4fa33d2d2b16af89b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '243766affd4daeddf4938b5d11c956a8') in 0.0166161 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c448aae6c7abc10274eed2261349d355 DependenciesID=120ec2db929a9227b48b69cea6e0f3bd StaticDependenciesID=3c637411fdaf5bcc39eaf6719343173b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Scripts/Interfaces/SINT_IPuzzleKey.cs
+  importAddress: Guid(9c8f7dde346fde34bbbd2efedd3d4a08) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Interfaces/SINT_IPuzzleKey.cs using Guid(9c8f7dde346fde34bbbd2efedd3d4a08) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0c41d7ff16f7e5a4ee8ed4a55cd089be') in 0.0188504 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d1ed8e22bec1601b0c87fbb8ef6f1ff7 DependenciesID=5581eee6a36be1139ebf2e290015deb6 StaticDependenciesID=714645965ccd7c172520bcb272a622fa 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/2D/Text/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader
+  importAddress: Guid(bc1ede39bf3643ee8e493720e4259791) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/2D/Text/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader using Guid(bc1ede39bf3643ee8e493720e4259791) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'caeb160406f8e039e5bf707ae900ff2b') in 0.0218351 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=17612c6a210676bdf9b13b9121143ebd DependenciesID=57d17ea31e673f7ebf22ca357568a1c1 StaticDependenciesID=b2e4bad493ac3537cb302ac08a5c77f9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/2D/Text/TextMesh Pro/Sprites/EmojiOne Attribution.txt
+  importAddress: Guid(381dcb09d5029d14897e55f98031fca5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/2D/Text/TextMesh Pro/Sprites/EmojiOne Attribution.txt using Guid(381dcb09d5029d14897e55f98031fca5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '724c2c3b268458c909f638e8aeaf53fc') in 0.0204889 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a9b1a1c55c48146f340af8a51025bbc1 DependenciesID=33a52ece25a9df4ba3d4c7bffc1810f8 StaticDependenciesID=d23d653de51e65b169ddf11cdefc90b4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Scripts/DialogueSystem/Data/SCR_Dialogue_Group.cs
+  importAddress: Guid(b464b74c61db2a043b2977b05bc8822a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/DialogueSystem/Data/SCR_Dialogue_Group.cs using Guid(b464b74c61db2a043b2977b05bc8822a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '19056127348ae39548d3f416fa54f026') in 0.0238663 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5f1778339dfeaadf86019f1cb8a96325 DependenciesID=d203438ceb52a15008df19059bb8f626 StaticDependenciesID=1f6e80cd6647c977b0c091d9b6eb4951 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Scripts/UI/Inventory/KeyInventory/SCR_Key_Container.cs
+  importAddress: Guid(748e69741f81ed640963336ab1057593) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/UI/Inventory/KeyInventory/SCR_Key_Container.cs using Guid(748e69741f81ed640963336ab1057593) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'aa4133ff772b196de83777e09146364f') in 0.0217643 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=39194b04744e187b91ebaf87f3759112 DependenciesID=f9b588d7c0a7855ae9bdd687033dbf7c StaticDependenciesID=52dbd3313d58769a05fcef59f7049f2f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Scripts/Resources/SaveData/DialogueEditor/Graphs/NoChoicesExampleGraph.asset
+  importAddress: Guid(112b2ebdebaf97a4f98e8c2e74f143b8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Resources/SaveData/DialogueEditor/Graphs/NoChoicesExampleGraph.asset using Guid(112b2ebdebaf97a4f98e8c2e74f143b8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e89eb4e7db466c82e2a0a21c1b2572be') in 0.0190473 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5f24b451a824bb481bee30848c03ad80 DependenciesID=e7d235014d1a1b4a5dfd7d22e7030c9e StaticDependenciesID=2e646d8ad6a0ae2a45a1de94f7e11503 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/2D/Text/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph
+  importAddress: Guid(ca2ed216f98028c4dae6c5224a952b3c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/2D/Text/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph using Guid(ca2ed216f98028c4dae6c5224a952b3c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b575cea0b4a523c506b0775e299ee806') in 0.0221676 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=34c9eef6b7836245aadd7ebe0097935f DependenciesID=5cbd1450e7257d63615164b5da52d1fd StaticDependenciesID=d2e47b0202b7793cc774999f519fc45b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Scripts/DialogueSystem/Save/SCR_Dialogue_Choice_Data.cs
+  importAddress: Guid(e01d8342691fe1042a35074395da9f59) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/DialogueSystem/Save/SCR_Dialogue_Choice_Data.cs using Guid(e01d8342691fe1042a35074395da9f59) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '24a9456300af4c905fd5fd912f84656d') in 0.0192148 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3351a1fbc179dddecb77ef647a454b18 DependenciesID=cada17f9f26ee1fbb2e008fd9ee4caae StaticDependenciesID=755ad572a50e2ddf35ecffd74183e70e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Scripts/Resources/SRES_Test_Cylinder_tem.asset
+  importAddress: Guid(781189280509ab642948fa2c46b463d2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Resources/SRES_Test_Cylinder_tem.asset using Guid(781189280509ab642948fa2c46b463d2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '64662f9191375d2556880b4f22070d01') in 0.0236511 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=010c83d8f49ae7f7f88e5abdd8e9693c DependenciesID=7e88833c80440097ba56fb923649b25e StaticDependenciesID=097e1d1486924ea6ac4454b42ac17295 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 23
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Scripts/DialogueSystem/Save/SCR_Dialogue_Group_Save_Data.cs
+  importAddress: Guid(cb5599f4b5b269e46b89429c6f713505) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/DialogueSystem/Save/SCR_Dialogue_Group_Save_Data.cs using Guid(cb5599f4b5b269e46b89429c6f713505) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7006ee0bc37b3bb0a0da8c6f3e3c8258') in 0.0181253 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b2319b73f4be898b5b50458d09be5afb DependenciesID=7050202b262da6d514e28a170c2ddffd StaticDependenciesID=29c38569483b4c1f2accbc162611778b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Scripts/DialogueSystem/Dialogue Editor Window/SWIN_Dialogue_Window_Editor.cs
+  importAddress: Guid(b9bdddb82e18208449ec3ccc02687bd1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/DialogueSystem/Dialogue Editor Window/SWIN_Dialogue_Window_Editor.cs using Guid(b9bdddb82e18208449ec3ccc02687bd1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a62d226e241c47eedabfce51764446a5') in 0.0204112 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fb1f21ea8d98aa3df9a52bbb816417ab DependenciesID=91c873a5f7fcddfadd7b2cbe8e5106aa StaticDependenciesID=48aa24a0d1be9b0d4059e0c73e97abda 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/2D/Text/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader
+  importAddress: Guid(85187c2149c549c5b33f0cdb02836b17) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/2D/Text/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader using Guid(85187c2149c549c5b33f0cdb02836b17) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '871d67e420737bff6fa5c80e3e80e631') in 0.022401 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8365a50c41071bd99a9a25f6cab44906 DependenciesID=557750c9bf1091376610d71e9b7fccc6 StaticDependenciesID=58c6b186186993a6af1eb808477416bb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/2D/Text/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader
+  importAddress: Guid(1e3b057af24249748ff873be7fafee47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/2D/Text/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader using Guid(1e3b057af24249748ff873be7fafee47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6bca21fa33d930bb48c397b6a6dc435b') in 0.0189441 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6050527e5a7d094791151d96b12a772c DependenciesID=b3416947ad4ee028d9016af88ce85fb2 StaticDependenciesID=ba05bf65226584121c1346f54df493db 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Scripts/Interfaces/SINT_IPick_Up.cs
+  importAddress: Guid(ee4335b3ed0fe9b4a841b038a6a752e7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Interfaces/SINT_IPick_Up.cs using Guid(ee4335b3ed0fe9b4a841b038a6a752e7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0f95e27d76cfa869e399960f5f3ecefc') in 0.0196719 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aae32fef69017e40185570f059675c42 DependenciesID=200d9c46b32265de7992fbf8c9bd2658 StaticDependenciesID=b51bfe72a6181707a60909063aca0f36 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Prefabs/TempPrefabs/FAB_Tripod_Camera.prefab
+  importAddress: Guid(717c38988491e84488d66f56ea289508) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/TempPrefabs/FAB_Tripod_Camera.prefab using Guid(717c38988491e84488d66f56ea289508) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a111173abec1489c46f8c67e155e3d79') in 0.0321792 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7f74156230da3d2aaa60e9f8c9fe15da DependenciesID=c47b47f3b5fe1efa221798a799f6d3ee StaticDependenciesID=f8c4fa5de7aad03899103f6cc485088e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 51
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/2D/Text/TextMesh Pro/Shaders/TMPro.cginc
+  importAddress: Guid(407bc68d299748449bbf7f48ee690f8d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/2D/Text/TextMesh Pro/Shaders/TMPro.cginc using Guid(407bc68d299748449bbf7f48ee690f8d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '19b212ee37ae8bb5c1599a04205efbad') in 0.0322565 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=17b3401dbaea0d84891ea6e15735c856 DependenciesID=510efda57cda84b1694eac8509f130f6 StaticDependenciesID=5392e794b82f768427ad6b171babacf0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Scripts/ScriptableObjects/SOB_Item_Data.cs
+  importAddress: Guid(94bc6204c4d512e4b957f9f4ba0b5bce) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/ScriptableObjects/SOB_Item_Data.cs using Guid(94bc6204c4d512e4b957f9f4ba0b5bce) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8ea6484d03a862efbd87361d4d927725') in 0.0220175 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=789a15b1926e4c5fe5ead11030665910 DependenciesID=c59606468cb02b4fec583a0182f1dc18 StaticDependenciesID=df9dcd4b39c9826ddbbb8e2016b7b330 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Scripts/DialogueSystem/SCR_Dialogue_Manager.cs
+  importAddress: Guid(091fb61471521944ea88dfeadc1c78f1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/DialogueSystem/SCR_Dialogue_Manager.cs using Guid(091fb61471521944ea88dfeadc1c78f1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'de2019f8207adb2a7ca64f47c230c111') in 0.0174284 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5fa225344ec7051a375d20c9375135e1 DependenciesID=d1fa88e620b895d3d61fdfb8a612706a StaticDependenciesID=84b261ba1cbc8ef1e53e52cae64581f5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Scripts/UI/Photobook/SCR_Photo_Manager.cs
+  importAddress: Guid(26d43263918447f47ba733d4298cbf9e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/UI/Photobook/SCR_Photo_Manager.cs using Guid(26d43263918447f47ba733d4298cbf9e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '54a0f14d40999c313996546b72867624') in 0.017062 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=07f7b118aa42c84d32099fd7290621e1 DependenciesID=9ae3945b3db916ec1725d716200970c7 StaticDependenciesID=9b30b06bc5e54e212688ab44f5fb6238 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/2D/Text/TextMesh Pro/Resources/LineBreaking Following Characters.txt
+  importAddress: Guid(fade42e8bc714b018fac513c043d323b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/2D/Text/TextMesh Pro/Resources/LineBreaking Following Characters.txt using Guid(fade42e8bc714b018fac513c043d323b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '91cabbdce0e4ae2354e2432ae13f13a2') in 0.0177227 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0841b6a3dbd0d10cab383ce2358d4bd3 DependenciesID=9dd98755f157123d3e5494ef5de688c6 StaticDependenciesID=90e18e177f71b5b2ecebe031e5e8ac67 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/2D/Text/TextMesh Pro/Sprites/EmojiOne.json
+  importAddress: Guid(8f05276190cf498a8153f6cbe761d4e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/2D/Text/TextMesh Pro/Sprites/EmojiOne.json using Guid(8f05276190cf498a8153f6cbe761d4e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '112af55cdeb3525acf5f3ea868d55411') in 0.0178963 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d57bcc3ac7d3704b9063e0f6ec4ae1f7 DependenciesID=a75e4d6d116b70f87991bdd1720c955a StaticDependenciesID=dc5ce949a5dc97aa99b774a84fdd9f86 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Scripts/Resources/SaveData/DialogueEditor/NoChoicesExampleFolder/NoChoicesExample.asset
+  importAddress: Guid(3d6dc2e1c2dcdfa41884a3411a0781d5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Resources/SaveData/DialogueEditor/NoChoicesExampleFolder/NoChoicesExample.asset using Guid(3d6dc2e1c2dcdfa41884a3411a0781d5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c01c0472d07c57d492579d5a36596d7e') in 0.0254241 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ac3a8f2dc5736fc6b1e0d2753e413b23 DependenciesID=6ba907296aa91fd8e964c19849b5effa StaticDependenciesID=e151cdc689631721d785e0a65f510f93 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Scripts/DialogueSystem/Data/SCR_Dialogue_Node_Error_Data.cs
+  importAddress: Guid(8cd3b8bb3c9c0aa40bd6c8db30003591) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/DialogueSystem/Data/SCR_Dialogue_Node_Error_Data.cs using Guid(8cd3b8bb3c9c0aa40bd6c8db30003591) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3d9cde60e567c115b8a76bb7f7861d04') in 0.02208 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=97df71d40b29c7a12c97b894ef78797a DependenciesID=e24183cfd4cc8c8979390703082ae5e8 StaticDependenciesID=1e64cc1800d860a9cb1bec59eb8c1034 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Scripts/EditorResources/UISS_Toolbar_Styles.uss
+  importAddress: Guid(7714318ebb52cef428792152e973075a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/EditorResources/UISS_Toolbar_Styles.uss using Guid(7714318ebb52cef428792152e973075a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '11e159b3eb092e5ea528f5e3690ae553') in 0.0177614 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=635fac5fe855ab0711a7428c036b2485 DependenciesID=37241782966659f4877f92a6b03c4e11 StaticDependenciesID=315b1b1eb6ee9aa0ad6c01ec2743332e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Settings/Graphics/Mobile_Renderer.asset
+  importAddress: Guid(65bc7dbf4170f435aa868c779acfb082) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Settings/Graphics/Mobile_Renderer.asset using Guid(65bc7dbf4170f435aa868c779acfb082) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fe89b73a253264c99258f7e8e3c3759b') in 0.0527856 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b67ac0cee49cb96a5810ac3c5326900c DependenciesID=a749e42bf1a420d44ef101bee9aa5ceb StaticDependenciesID=f79026edcb2e3c342172de334d726f61 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Scripts/UI/Inventory/BaseInventory/SCR_Inventory_Display.cs
+  importAddress: Guid(98598c64601525f4e9b60507a8f49e92) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/UI/Inventory/BaseInventory/SCR_Inventory_Display.cs using Guid(98598c64601525f4e9b60507a8f49e92) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5721589791bf709ff2aab010bcbbd9eb') in 0.0231755 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5f384391c4a5043cc76a7cf9c3745ec6 DependenciesID=9fe36f936679ecb3420ed9973edaf462 StaticDependenciesID=97176690579af256661d772edccb79f8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-Editor.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.BurstCompatibilityGen.dll at Library/ScriptAssemblies/Unity.Collections.BurstCompatibilityGen.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.DocCodeSamples.dll at Library/ScriptAssemblies/Unity.Collections.DocCodeSamples.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.PerformanceTests.dll at Library/ScriptAssemblies/Unity.Collections.PerformanceTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.dll at Library/ScriptAssemblies/Unity.Collections.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.Playmode.dll at Library/ScriptAssemblies/Unity.Collections.Tests.Playmode.dll not valid. Loading of assembly skipped.
+Assembly Unity.InputSystem.IntegrationTests.dll at Library/ScriptAssemblies/Unity.InputSystem.IntegrationTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Mathematics.Tests.dll at Library/ScriptAssemblies/Unity.Mathematics.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Nuget.Mono-Cecil.dll at Library/ScriptAssemblies/Unity.Nuget.Mono-Cecil.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Config.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Searcher.EditorTests.dll at Library/ScriptAssemblies/Unity.Searcher.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Settings.Tests.dll at Library/ScriptAssemblies/Unity.Settings.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.ShaderGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.ShaderGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.UnifiedRayTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.61 ms, found 4 plugins.
+Shader 'Universal Render Pipeline/Autodesk Interactive/AutodeskInteractive': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader 'Universal Render Pipeline/Autodesk Interactive/AutodeskInteractiveTransparent': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader 'Universal Render Pipeline/Autodesk Interactive/AutodeskInteractiveMasked': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader 'Universal Render Pipeline/Nature/SpeedTree8_PBRLit': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Shader 'Universal Render Pipeline/Nature/SpeedTree9_URP': fallback shader 'Hidden/Shader Graph/FallbackError' not found
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.230 seconds
+Domain Reload Profiling: 2541ms
+	BeginReloadAssembly (346ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (100ms)
+	RebuildCommonClasses (58ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (98ms)
+	LoadAllAssembliesAndSetupDomain (793ms)
+		LoadAssemblies (662ms)
+		AnalyzeDomain (285ms)
+			TypeCache.Refresh (15ms)
+			BuildScriptInfoCaches (253ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (1231ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (192ms)
+			ProcessInitializeOnLoadAttributes (578ms)
+			ProcessInitializeOnLoadMethodAttributes (148ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (20ms)
+Refreshing native plugins compatible for Editor in 3.14 ms, found 4 plugins.
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7338 unused Assets / (6.6 MB). Loaded Objects now: 8200.
+Memory consumption went from 165.8 MB to 159.2 MB.
+Total: 15.766000 ms (FindLiveObjects: 1.019600 ms CreateObjectMapping: 0.892200 ms MarkObjects: 8.699900 ms  DeleteObjects: 5.152600 ms)
+
+Prepare: number of updated asset objects reloaded= 0

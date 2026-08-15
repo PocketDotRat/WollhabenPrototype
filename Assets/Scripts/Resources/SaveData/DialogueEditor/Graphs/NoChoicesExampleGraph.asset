@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 014a7a9e1749e9442bd906eeb30ddea0, type: 3}
+  m_Name: NoChoicesExampleGraph
+  m_EditorClassIdentifier: 
+  <FileName>k__BackingField: NoChoicesExample
+  <Groups>k__BackingField:
+  - <ID>k__BackingField: f2592ccf-8806-4f75-bcc3-3c63921dd320
+    <Name>k__BackingField: GroupExample1
+    <Position>k__BackingField: {x: 47.999985, y: -1063.2}
+  - <ID>k__BackingField: 81658251-06e5-4b67-b909-355b7d46e48a
+    <Name>k__BackingField: GroupExample2
+    <Position>k__BackingField: {x: 28.79999, y: -722.39996}
+  <Nodes>k__BackingField:
+  - <ID>k__BackingField: 8a8272ee-96f4-48f1-8c2b-2c978fb49041
+    <Name>k__BackingField: DialogueName3
+    <Text>k__BackingField: Dialogue text.
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: 
+    <GroupID>k__BackingField: f2592ccf-8806-4f75-bcc3-3c63921dd320
+    <DType>k__BackingField: 0
+    <Position>k__BackingField: {x: 611.2, y: -1002.4}
+  - <ID>k__BackingField: 7dcee598-260a-4646-8f05-36c5906753ae
+    <Name>k__BackingField: DialogueName1
+    <Text>k__BackingField: Dialogue text.
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: ee157979-0dbe-4632-bee8-79f172d13282
+    <GroupID>k__BackingField: 
+    <DType>k__BackingField: 0
+    <Position>k__BackingField: {x: 17.6, y: -387.2}
+  - <ID>k__BackingField: ee157979-0dbe-4632-bee8-79f172d13282
+    <Name>k__BackingField: DialogueName2
+    <Text>k__BackingField: Dialogue text.
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: 5dabd105-da53-4615-9f75-31b8301f145e
+    <GroupID>k__BackingField: 
+    <DType>k__BackingField: 0
+    <Position>k__BackingField: {x: 296, y: -388}
+  - <ID>k__BackingField: 5dabd105-da53-4615-9f75-31b8301f145e
+    <Name>k__BackingField: DialogueName3
+    <Text>k__BackingField: Dialogue text.
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: 
+    <GroupID>k__BackingField: 
+    <DType>k__BackingField: 0
+    <Position>k__BackingField: {x: 568.8, y: -388.8}
+  - <ID>k__BackingField: cdff1180-2f9b-417c-b750-d2a25a20f3f4
+    <Name>k__BackingField: DialogueName1
+    <Text>k__BackingField: Dialogue text.
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: d1f9dabd-8d10-4a21-89b6-472d1d90bda2
+    <GroupID>k__BackingField: f2592ccf-8806-4f75-bcc3-3c63921dd320
+    <DType>k__BackingField: 0
+    <Position>k__BackingField: {x: 73.6, y: -1001.6}
+  - <ID>k__BackingField: d1f9dabd-8d10-4a21-89b6-472d1d90bda2
+    <Name>k__BackingField: DialogueName2
+    <Text>k__BackingField: Dialogue text.
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: 8a8272ee-96f4-48f1-8c2b-2c978fb49041
+    <GroupID>k__BackingField: f2592ccf-8806-4f75-bcc3-3c63921dd320
+    <DType>k__BackingField: 0
+    <Position>k__BackingField: {x: 356.80002, y: -1001.6}
+  - <ID>k__BackingField: 6b314622-c1c2-427b-a46e-0fba973d0670
+    <Name>k__BackingField: DialogueName1
+    <Text>k__BackingField: Dialogue text.
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: 2009b37f-ea20-4b55-96cc-115b5124496a
+    <GroupID>k__BackingField: 81658251-06e5-4b67-b909-355b7d46e48a
+    <DType>k__BackingField: 0
+    <Position>k__BackingField: {x: 54.4, y: -659.2}
+  - <ID>k__BackingField: 2009b37f-ea20-4b55-96cc-115b5124496a
+    <Name>k__BackingField: DialogueName2
+    <Text>k__BackingField: Dialogue text.
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: e9dd25e4-339e-444f-b2c1-0148e12cbe9a
+    <GroupID>k__BackingField: 81658251-06e5-4b67-b909-355b7d46e48a
+    <DType>k__BackingField: 0
+    <Position>k__BackingField: {x: 335.2, y: -661.6}
+  - <ID>k__BackingField: e9dd25e4-339e-444f-b2c1-0148e12cbe9a
+    <Name>k__BackingField: DialogueName3
+    <Text>k__BackingField: Dialogue text.
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: 
+    <GroupID>k__BackingField: 81658251-06e5-4b67-b909-355b7d46e48a
+    <DType>k__BackingField: 0
+    <Position>k__BackingField: {x: 622.4, y: -652.8}
+  <OldGroupNames>k__BackingField:
+  - GroupExample1
+  - GroupExample2
+  <OldUngroupedNodeNames>k__BackingField:
+  - DialogueName1
+  - DialogueName2
+  - DialogueName3
+  <OldGroupedNodeNames>k__BackingField:
+    list:
+    - Key: GroupExample1
+      Value:
+      - DialogueName3
+      - DialogueName1
+      - DialogueName2
+    - Key: GroupExample2
+      Value:
+      - DialogueName1
+      - DialogueName2
+      - DialogueName3

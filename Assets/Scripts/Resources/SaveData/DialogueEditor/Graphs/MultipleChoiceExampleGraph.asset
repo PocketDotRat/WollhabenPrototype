@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 014a7a9e1749e9442bd906eeb30ddea0, type: 3}
+  m_Name: MultipleChoiceExampleGraph
+  m_EditorClassIdentifier: 
+  <FileName>k__BackingField: MultipleChoiceExample
+  <Groups>k__BackingField: []
+  <Nodes>k__BackingField:
+  - <ID>k__BackingField: d0415743-fa4c-4c20-8519-e4fcedd0a175
+    <Name>k__BackingField: Choice1
+    <Text>k__BackingField: You picked choice 1.
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: 
+    <GroupID>k__BackingField: 
+    <DType>k__BackingField: 0
+    <Position>k__BackingField: {x: 764, y: 38.4}
+  - <ID>k__BackingField: a41e719c-0329-4cd2-a059-7f637c64d37b
+    <Name>k__BackingField: Choice3
+    <Text>k__BackingField: You picked choice 3.
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: 
+    <GroupID>k__BackingField: 
+    <DType>k__BackingField: 0
+    <Position>k__BackingField: {x: 765.60004, y: 446.4}
+  - <ID>k__BackingField: b56380cf-154f-482b-b1e9-babf33376e85
+    <Name>k__BackingField: Choice2
+    <Text>k__BackingField: You picked choice 2.
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: 
+    <GroupID>k__BackingField: 
+    <DType>k__BackingField: 0
+    <Position>k__BackingField: {x: 764, y: 247.20001}
+  - <ID>k__BackingField: f13890b2-98af-4f81-a075-814727f8f9fe
+    <Name>k__BackingField: IntroChoice
+    <Text>k__BackingField: 'Welcome to the introduction of the multiple choice system.
+      Please continue to make a choice. '
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: 8e28a4fd-932a-49e2-84cf-977b6c4a93f1
+    <GroupID>k__BackingField: 
+    <DType>k__BackingField: 0
+    <Position>k__BackingField: {x: -294.4, y: 221.6}
+  - <ID>k__BackingField: 8e28a4fd-932a-49e2-84cf-977b6c4a93f1
+    <Name>k__BackingField: ChoiceExample
+    <Text>k__BackingField: 'This is an example of a multiple choice node. '
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Choice 1
+      <NodeID>k__BackingField: d0415743-fa4c-4c20-8519-e4fcedd0a175
+    - <Text>k__BackingField: 'Choice 2 '
+      <NodeID>k__BackingField: b56380cf-154f-482b-b1e9-babf33376e85
+    - <Text>k__BackingField: Choice 3
+      <NodeID>k__BackingField: a41e719c-0329-4cd2-a059-7f637c64d37b
+    <GroupID>k__BackingField: 
+    <DType>k__BackingField: 1
+    <Position>k__BackingField: {x: 332.80002, y: 198.4}
+  <OldGroupNames>k__BackingField: []
+  <OldUngroupedNodeNames>k__BackingField:
+  - Choice1
+  - Choice3
+  - Choice2
+  - IntroChoice
+  - ChoiceExample
+  <OldGroupedNodeNames>k__BackingField:
+    list: []

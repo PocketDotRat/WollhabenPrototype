@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45786a37c6480bc4ba806f9c9a72d2a5, type: 3}
+  m_Name: NoChoicesExample
+  m_EditorClassIdentifier: 
+  <FileName>k__BackingField: NoChoicesExample
+  <DialogueGroups>k__BackingField:
+    list:
+    - Key: {fileID: 11400000, guid: 86a0254dee2ab3f4ca520a243e0dfd55, type: 2}
+      Value:
+      - {fileID: 11400000, guid: 06e0e728dd49cef4e886abc652666c90, type: 2}
+      - {fileID: 11400000, guid: e8e0a506f8d7e2b45b5e053ab99d49f0, type: 2}
+      - {fileID: 11400000, guid: fee3a49cabf8cbd4ebb466f3bda33961, type: 2}
+    - Key: {fileID: 11400000, guid: 7852cc8a5e57566489e9c07d23077a68, type: 2}
+      Value:
+      - {fileID: 11400000, guid: 6a69d129cd8715f47b14195ff209f7e2, type: 2}
+      - {fileID: 11400000, guid: 277448b54807c5548b99dbf14f1a54ce, type: 2}
+      - {fileID: 11400000, guid: e8d42a3461fec4b4c8d75a7273f0af2b, type: 2}
+  <UngroupedDialogue>k__BackingField:
+  - {fileID: 11400000, guid: 95ffa2709a06c7a47a0db79a94f92745, type: 2}
+  - {fileID: 11400000, guid: 3ead567de1a2fac449dc165312c23f1d, type: 2}
+  - {fileID: 11400000, guid: 3992bd28836aa0944b9f7818767961ff, type: 2}
